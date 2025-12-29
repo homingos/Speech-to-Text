@@ -1,0 +1,14 @@
+{
+  "name": "com.flam.stt",
+  "version": "1.0.0",
+  "description": "Simple web app transcribing audio from speech input",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Aryan Solanki",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/speech": "^7.2.1"
+  }
+}
