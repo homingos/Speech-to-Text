@@ -4,11 +4,17 @@
   "description": "Simple web app transcribing audio from speech input",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  },
+  "dependencies": {
+    "vite-plugin-mkcert": "^1.17.9",
+    "@google-cloud/speech": "^7.2.1"
   },
   "author": "Aryan Solanki",
-  "license": "ISC",
-  "dependencies": {
-    "@google-cloud/speech": "^7.2.1"
-  }
+  "license": "ISC"
 }
